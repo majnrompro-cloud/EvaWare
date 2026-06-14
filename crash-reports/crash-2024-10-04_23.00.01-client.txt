@@ -1,0 +1,74 @@
+---- Minecraft Crash Report ----
+// Shall we play a game?
+
+Time: 04.10.2024, 23:00
+Description: Initializing game
+
+java.lang.OutOfMemoryError: Java heap space
+	at java.desktop/java.awt.image.DataBufferInt.<init>(DataBufferInt.java:75)
+	at java.desktop/java.awt.image.Raster.createPackedRaster(Raster.java:539)
+	at java.desktop/java.awt.image.DirectColorModel.createCompatibleWritableRaster(DirectColorModel.java:1032)
+	at java.desktop/java.awt.image.BufferedImage.<init>(BufferedImage.java:333)
+	at eva.ware.utils.text.font.styled.GlyphPage.<init>(GlyphPage.java:43)
+	at eva.ware.utils.text.font.styled.StyledFont.<init>(StyledFont.java:31)
+	at eva.ware.utils.text.font.ClientFonts.init(ClientFonts.java:75)
+	at eva.ware.Evaware.clientLoad(Evaware.java:115)
+	at eva.ware.Evaware.<init>(Evaware.java:102)
+	at net.minecraft.client.Minecraft.<init>(Minecraft.java:433)
+	at net.minecraft.client.main.Main.main(Main.java:170)
+	at Start.main(Start.java:11)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at java.desktop/java.awt.image.DataBufferInt.<init>(DataBufferInt.java:75)
+	at java.desktop/java.awt.image.Raster.createPackedRaster(Raster.java:539)
+	at java.desktop/java.awt.image.DirectColorModel.createCompatibleWritableRaster(DirectColorModel.java:1032)
+	at java.desktop/java.awt.image.BufferedImage.<init>(BufferedImage.java:333)
+	at eva.ware.utils.text.font.styled.GlyphPage.<init>(GlyphPage.java:43)
+	at eva.ware.utils.text.font.styled.StyledFont.<init>(StyledFont.java:31)
+	at eva.ware.utils.text.font.ClientFonts.init(ClientFonts.java:75)
+	at eva.ware.Evaware.clientLoad(Evaware.java:115)
+	at eva.ware.Evaware.<init>(Evaware.java:102)
+	at net.minecraft.client.Minecraft.<init>(Minecraft.java:433)
+
+-- Initialization --
+Details:
+Stacktrace:
+	at net.minecraft.client.main.Main.main(Main.java:170)
+	at Start.main(Start.java:11)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.16.5
+	Minecraft Version ID: 05ce8ac2b318428fbf819c0125690fb6
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 17.0.12, Amazon.com Inc.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Amazon.com Inc.
+	Memory: 26230840 bytes (25 MB) / 1329594368 bytes (1268 MB) up to 1329594368 bytes (1268 MB)
+	CPUs: 8
+	JVM Flags: 0 total; 
+	Launched Version: mcp
+	Backend library: LWJGL version 3.2.2 build 10
+	Backend API: NVIDIA GeForce GTX 1050/PCIe/SSE2 GL version 4.6.0 NVIDIA 565.90, NVIDIA Corporation
+	GL Caps: Using framebuffer using OpenGL 3.0
+	Using VBOs: Yes
+	Is Modded: Very likely; Jar signature invalidated
+	Type: Client (map_client.txt)
+	CPU: 8x AMD Ryzen 5 2500U with Radeon Vega Mobile Gfx 
+	OptiFine Version: OptiFine_1.16.5_HD_U_G8
+	OptiFine Build: ~~NULL~~
+	Render Distance Chunks: 8
+	Mipmaps: 4
+	Anisotropic Filtering: 1
+	Antialiasing: 0
+	Multitexture: false
+	Shaders: null
+	OpenGlVersion: 4.6.0 NVIDIA 565.90
+	OpenGlRenderer: NVIDIA GeForce GTX 1050/PCIe/SSE2
+	OpenGlVendor: NVIDIA Corporation
+	CpuCount: 8

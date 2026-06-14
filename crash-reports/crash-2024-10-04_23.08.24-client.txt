@@ -1,0 +1,80 @@
+---- Minecraft Crash Report ----
+// Don't do that.
+
+Time: 04.10.2024, 23:08
+Description: Rendering screen
+
+java.lang.NullPointerException: Cannot invoke "eva.ware.utils.text.font.styled.StyledFont.getWidth(String)" because "eva.ware.utils.text.font.ClientFonts.icons_wex[35]" is null
+	at eva.ware.ui.clickgui.Panel.render(Panel.java:81)
+	at eva.ware.ui.clickgui.DropDown.render(DropDown.java:168)
+	at net.minecraft.client.renderer.GameRenderer.updateCameraAndRender(GameRenderer.java:794)
+	at net.minecraft.client.Minecraft.runGameLoop(Minecraft.java:983)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:574)
+	at net.minecraft.client.main.Main.main(Main.java:193)
+	at Start.main(Start.java:11)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at eva.ware.ui.clickgui.Panel.render(Panel.java:81)
+	at eva.ware.ui.clickgui.DropDown.render(DropDown.java:168)
+
+-- Screen render details --
+Details:
+	Screen name: ~~ERROR~~ NullPointerException: Cannot invoke "Object.getClass()" because "this.mc.currentScreen" is null
+	Mouse location: Scaled: (480, 270). Absolute: (960.000000, 540.000000)
+	Screen size: Scaled: (960, 540). Absolute: (1920, 1080). Scale factor of 2.000000
+
+-- Affected level --
+Details:
+	All players: 1 total; [ClientPlayerEntity['evaware_469'/1508709794, l='ClientLevel', x=5.00, y=251.00, z=2.40]]
+	Chunk stats: Client Chunk Cache: 121, 9
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (7,450,7), Chunk: (at 7,28,7 in 0,0; contains blocks 0,0,0 to 15,255,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,0,0 to 511,255,511)
+	Level time: 57 game time, 23756 day time
+	Server brand: BotFilter (https://vk.cc/8hr1pU)
+	Server type: Non-integrated multiplayer server
+Stacktrace:
+	at net.minecraft.client.world.ClientWorld.fillCrashReport(ClientWorld.java:531)
+	at net.minecraft.client.Minecraft.addGraphicsAndWorldToCrashReport(Minecraft.java:2300)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:590)
+	at net.minecraft.client.main.Main.main(Main.java:193)
+	at Start.main(Start.java:11)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.16.5
+	Minecraft Version ID: 7fda109bf05e4b278471dd899e041815
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 17.0.12, Amazon.com Inc.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Amazon.com Inc.
+	Memory: 186245120 bytes (177 MB) / 477102080 bytes (455 MB) up to 1329594368 bytes (1268 MB)
+	CPUs: 8
+	JVM Flags: 0 total; 
+	Launched Version: mcp
+	Backend library: LWJGL version 3.2.2 build 10
+	Backend API: NVIDIA GeForce GTX 1050/PCIe/SSE2 GL version 4.6.0 NVIDIA 565.90, NVIDIA Corporation
+	GL Caps: Using framebuffer using OpenGL 3.0
+	Using VBOs: Yes
+	Is Modded: Very likely; Jar signature invalidated
+	Type: Client (map_client.txt)
+	Graphics mode: fancy
+	Resource Packs: 
+	Current Language: English (US)
+	CPU: 8x AMD Ryzen 5 2500U with Radeon Vega Mobile Gfx 
+	OptiFine Version: OptiFine_1.16.5_HD_U_G8
+	OptiFine Build: ~~NULL~~
+	Render Distance Chunks: 5
+	Mipmaps: 4
+	Anisotropic Filtering: 1
+	Antialiasing: 0
+	Multitexture: false
+	Shaders: null
+	OpenGlVersion: 4.6.0 NVIDIA 565.90
+	OpenGlRenderer: NVIDIA GeForce GTX 1050/PCIe/SSE2
+	OpenGlVendor: NVIDIA Corporation
+	CpuCount: 8
